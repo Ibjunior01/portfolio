@@ -99,7 +99,40 @@ const portfolioProjects = [
   featured: true
 },
 
-// 04 — SISTEMA OPERACIONAL / FINANCEIRO
+// 04 — Monitor milhas
+{
+  id: "monitor-milhas",
+
+  name: "Monitor de Milhas",
+
+  category: "Automação",
+
+  type: "Automação • Dados • Integrações",
+
+  status: "CONCLUÍDO",
+
+  statusKey: "concluido",
+
+  statusClass: "status-concluido",
+
+  problem:
+    "Monitorar automaticamente promoções de transferência de pontos, avaliar oportunidades com regras de negócio e manter o dashboard sincronizado com o estado real do monitor.",
+
+  stack: [
+    "Python",
+    "Streamlit",
+    "Pandas",
+    "GitHub Actions",
+    "Telegram",
+    "Pytest"
+  ],
+
+  slug: "monitor-milhas.html",
+
+  featured: false
+},
+
+// 05 — SISTEMA OPERACIONAL / FINANCEIRO
   {
     id: "pilates",
     name: "Gestão para Estúdio de Pilates",
@@ -124,7 +157,7 @@ const portfolioProjects = [
     featured: false
   },
 
-// 04 — AUTOMAÇÃO GOOGLE WORKSPACE
+// 06 — AUTOMAÇÃO GOOGLE WORKSPACE
   {
     id: "gestao-estudos",
     name: "Sistema de Gestão de Estudos",
@@ -150,7 +183,7 @@ const portfolioProjects = [
   },
 
 
-// 05 — EM DESENVOLVIMENTO
+// 07 — EM DESENVOLVIMENTO
   {
     id: "whatsapp-scheduler",
     name: "WhatsApp Scheduler Pro",
@@ -176,7 +209,7 @@ const portfolioProjects = [
     featured: false
   },
 
-// 06 Manutenção
+// 08 Manutenção
 
   {
     id: "manutencao",

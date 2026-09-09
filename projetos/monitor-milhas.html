@@ -1,0 +1,1929 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>
+    Monitor de Milhas | Automação e Monitoramento
+  </title>
+
+  <meta
+    name="description"
+    content="Case Monitor de Milhas: automação em Python para coleta de promoções, análise de oportunidades, regras de negócio, alertas via Telegram e dashboard em Streamlit."
+  >
+
+  <meta
+    name="theme-color"
+    content="#0f172a"
+  >
+
+
+  <!-- SEO -->
+
+  <link
+    rel="canonical"
+    href="https://ibermon-portfolio.vercel.app/projetos/monitor-milhas.html"
+  >
+
+  <meta
+    name="robots"
+    content="index, follow"
+  >
+
+
+  <!-- OPEN GRAPH -->
+
+  <meta
+    property="og:type"
+    content="article"
+  >
+
+  <meta
+    property="og:locale"
+    content="pt_BR"
+  >
+
+  <meta
+    property="og:site_name"
+    content="Portfólio Ibermon Junior"
+  >
+
+  <meta
+    property="og:title"
+    content="Monitor de Milhas | Automação e Monitoramento"
+  >
+
+  <meta
+    property="og:description"
+    content="Sistema automatizado para monitoramento de promoções de transferência de pontos, com regras de negócio, persistência, Telegram, Streamlit e GitHub Actions."
+  >
+
+  <meta
+    property="og:url"
+    content="https://ibermon-portfolio.vercel.app/projetos/monitor-milhas.html"
+  >
+
+  <meta
+    property="og:image"
+    content="https://ibermon-portfolio.vercel.app/assets/images/og/portfolio-og.png"
+  >
+
+  <meta
+    property="og:image:alt"
+    content="Portfólio de Ibermon Junior — Desenvolvedor Full Stack, Automação, IA e Dados"
+  >
+
+
+  <!-- X / TWITTER -->
+
+  <meta
+    name="twitter:card"
+    content="summary_large_image"
+  >
+
+  <meta
+    name="twitter:title"
+    content="Monitor de Milhas | Automação e Monitoramento"
+  >
+
+  <meta
+    name="twitter:description"
+    content="Python, Streamlit, GitHub Actions, Telegram, regras de negócio, persistência e automação."
+  >
+
+  <meta
+    name="twitter:image"
+    content="https://ibermon-portfolio.vercel.app/assets/images/og/portfolio-og.png"
+  >
+
+  <meta
+    name="twitter:image:alt"
+    content="Portfólio de Ibermon Junior — Desenvolvedor Full Stack, Automação, IA e Dados"
+  >
+
+
+  <!-- TEMA -->
+
+  <script>
+    (() => {
+
+      const savedTheme =
+        localStorage.getItem("portfolio-theme");
+
+      const prefersDark =
+        window.matchMedia(
+          "(prefers-color-scheme: dark)"
+        ).matches;
+
+      const theme =
+        savedTheme ||
+        (prefersDark ? "dark" : "light");
+
+      document.documentElement
+        .setAttribute(
+          "data-theme",
+          theme
+        );
+
+    })();
+  </script>
+
+
+  <!-- CSS -->
+
+  <link
+    rel="stylesheet"
+    href="../assets/css/variables.css"
+  >
+
+  <link
+    rel="stylesheet"
+    href="../assets/css/reset.css"
+  >
+
+  <link
+    rel="stylesheet"
+    href="../assets/css/base.css"
+  >
+
+  <link
+    rel="stylesheet"
+    href="../assets/css/components.css"
+  >
+
+  <link
+    rel="stylesheet"
+    href="../assets/css/layout.css"
+  >
+
+  <link
+    rel="stylesheet"
+    href="../assets/css/case-study.css"
+  >
+
+  <link
+    rel="stylesheet"
+    href="../assets/css/responsive.css"
+  >
+
+
+  <!-- DADOS ESTRUTURADOS -->
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Monitor de Milhas",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web",
+    "description": "Sistema automatizado para monitoramento de promoções de transferência de pontos, análise de oportunidades, persistência e alertas.",
+    "url": "https://ibermon-portfolio.vercel.app/projetos/monitor-milhas.html",
+    "sameAs": [
+      "https://github.com/Ibjunior01/Monitor_Milhas"
+    ],
+    "author": {
+      "@type": "Person",
+      "name": "Ibermon Junior",
+      "url": "https://ibermon-portfolio.vercel.app/"
+    },
+    "programmingLanguage": [
+      "Python"
+    ]
+  }
+  </script>
+
+</head>
+
+
+<body id="topo">
+
+  <a
+    class="skip-link"
+    href="#conteudo-principal"
+  >
+    Ir para o conteúdo principal
+  </a>
+
+
+  <header
+    class="site-header"
+    id="site-header"
+  ></header>
+
+
+  <main id="conteudo-principal">
+
+
+    <!-- HERO -->
+
+    <section class="case-hero">
+
+      <div class="container">
+
+
+        <div class="case-breadcrumb">
+
+          <a href="../index.html">
+            Home
+          </a>
+
+          <span aria-hidden="true">
+            /
+          </span>
+
+          <a href="index.html">
+            Projetos
+          </a>
+
+          <span aria-hidden="true">
+            /
+          </span>
+
+          <span>
+            Monitor de Milhas
+          </span>
+
+        </div>
+
+
+        <div class="case-hero-grid">
+
+
+          <div>
+
+            <p class="eyebrow">
+              Automação • Dados • Integrações
+            </p>
+
+
+            <h1 class="case-title">
+              Monitor de Milhas
+            </h1>
+
+
+            <p class="case-summary">
+
+              Sistema automatizado para monitorar
+              promoções de transferência de pontos,
+              interpretar oportunidades, aplicar regras
+              financeiras e manter o usuário atualizado
+              por meio de dashboard e alertas via Telegram.
+
+            </p>
+
+
+            <div
+              class="hero-actions"
+              style="margin-top: var(--space-8);"
+            >
+
+              <a
+                class="button button-primary"
+                href="https://github.com/Ibjunior01/Monitor_Milhas"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Ver código no GitHub ↗
+              </a>
+
+              <a
+                class="button button-secondary"
+                href="#arquitetura"
+              >
+                Ver arquitetura
+              </a>
+
+            </div>
+
+          </div>
+
+
+          <aside class="case-meta">
+
+
+            <div class="case-meta-item">
+
+              <span class="case-meta-label">
+                Status
+              </span>
+
+              <span
+                class="status-badge status-concluido"
+              >
+                Concluído
+              </span>
+
+            </div>
+
+
+            <div class="case-meta-item">
+
+              <span class="case-meta-label">
+                Backend
+              </span>
+
+              <span class="case-meta-value">
+                Python
+              </span>
+
+            </div>
+
+
+            <div class="case-meta-item">
+
+              <span class="case-meta-label">
+                Dashboard
+              </span>
+
+              <span class="case-meta-value">
+                Streamlit • Altair
+              </span>
+
+            </div>
+
+
+            <div class="case-meta-item">
+
+              <span class="case-meta-label">
+                Automação
+              </span>
+
+              <span class="case-meta-value">
+                GitHub Actions
+              </span>
+
+            </div>
+
+
+            <div class="case-meta-item">
+
+              <span class="case-meta-label">
+                Qualidade
+              </span>
+
+              <span class="case-meta-value">
+                50 testes • Ruff • CI
+              </span>
+
+            </div>
+
+
+          </aside>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- 01 PROBLEMA -->
+
+    <section class="case-section">
+
+      <div class="container case-section-grid">
+
+        <div>
+
+          <p class="case-section-number">
+            01
+          </p>
+
+          <h2 class="case-section-title">
+            O problema
+          </h2>
+
+        </div>
+
+
+        <div class="case-content">
+
+          <p>
+
+            Promoções de transferência de pontos podem
+            surgir em diferentes fontes e permanecer
+            disponíveis por períodos curtos.
+
+          </p>
+
+
+          <p>
+
+            Acompanhar manualmente essas oportunidades
+            exige consultar diferentes publicações,
+            identificar o programa de destino, percentual
+            de bônus, validade e potencial financeiro.
+
+          </p>
+
+
+          <p>
+
+            Além da coleta, um sistema automatizado precisa
+            evitar notícias repetidas, conteúdo antigo,
+            promoções irrelevantes e inconsistências entre
+            o estado do monitor e o dashboard.
+
+          </p>
+
+
+          <div class="case-highlight">
+
+            <strong>
+              Desafio central
+            </strong>
+
+            Transformar uma busca manual e recorrente
+            em um fluxo automatizado, confiável e
+            orientado a regras de negócio.
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- 02 SOLUÇÃO -->
+
+    <section class="case-section">
+
+      <div class="container case-section-grid">
+
+        <div>
+
+          <p class="case-section-number">
+            02
+          </p>
+
+          <h2 class="case-section-title">
+            A solução
+          </h2>
+
+        </div>
+
+
+        <div class="case-content">
+
+          <p>
+
+            O Monitor de Milhas coleta informações de
+            fontes públicas, filtra conteúdos recentes,
+            interpreta promoções, aplica regras financeiras,
+            persiste o resultado e envia alertas quando
+            uma oportunidade atende aos critérios definidos.
+
+          </p>
+
+
+          <div class="feature-grid">
+
+
+            <article class="feature-card">
+
+              <h3>
+                Coleta automatizada
+              </h3>
+
+              <p>
+                Monitoramento de fontes públicas por
+                RSS e HTTP com filtros de recência.
+              </p>
+
+            </article>
+
+
+            <article class="feature-card">
+
+              <h3>
+                Parser
+              </h3>
+
+              <p>
+                Identificação de programa, bônus,
+                validade e informações relevantes
+                da promoção.
+              </p>
+
+            </article>
+
+
+            <article class="feature-card">
+
+              <h3>
+                Regras de negócio
+              </h3>
+
+              <p>
+                Avaliação baseada em pontos disponíveis,
+                bônus mínimo, valor do milheiro e
+                meta financeira.
+              </p>
+
+            </article>
+
+
+            <article class="feature-card">
+
+              <h3>
+                Alertas
+              </h3>
+
+              <p>
+                Envio de oportunidades aprovadas
+                por meio da Telegram Bot API.
+              </p>
+
+            </article>
+
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- 03 FLUXO -->
+
+    <section class="case-section">
+
+      <div class="container case-section-grid">
+
+        <div>
+
+          <p class="case-section-number">
+            03
+          </p>
+
+          <h2 class="case-section-title">
+            Pipeline de monitoramento
+          </h2>
+
+        </div>
+
+
+        <div class="case-content">
+
+          <p>
+
+            O projeto foi estruturado como um pipeline,
+            no qual cada etapa possui uma responsabilidade
+            específica.
+
+          </p>
+
+
+          <div class="case-highlight">
+
+            <strong>
+              Fluxo principal
+            </strong>
+
+            Fontes públicas → coleta RSS/HTTP →
+            filtro de recência → parser →
+            filtro Esfera → regras de negócio →
+            persistência → Telegram → dashboard.
+
+          </div>
+
+
+          <p>
+
+            Atualmente são analisadas oportunidades
+            relacionadas a LATAM Pass, Smiles e
+            Azul Fidelidade, tendo a Esfera como
+            origem monitorada.
+
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- 04 REGRAS -->
+
+    <section class="case-section">
+
+      <div class="container case-section-grid">
+
+        <div>
+
+          <p class="case-section-number">
+            04
+          </p>
+
+          <h2 class="case-section-title">
+            Regras de negócio
+          </h2>
+
+        </div>
+
+
+        <div class="case-content">
+
+          <p>
+
+            O sistema não trata qualquer notícia
+            encontrada como uma oportunidade válida.
+
+          </p>
+
+
+          <div class="feature-grid">
+
+
+            <article class="feature-card">
+
+              <h3>
+                Pontos disponíveis
+              </h3>
+
+              <p>
+                Quantidade de pontos Esfera utilizada
+                nas simulações financeiras.
+              </p>
+
+            </article>
+
+
+            <article class="feature-card">
+
+              <h3>
+                Bônus mínimo
+              </h3>
+
+              <p>
+                Cada programa pode possuir uma meta
+                mínima de percentual.
+              </p>
+
+            </article>
+
+
+            <article class="feature-card">
+
+              <h3>
+                Valor do milheiro
+              </h3>
+
+              <p>
+                Base para calcular o valor estimado
+                das milhas resultantes.
+              </p>
+
+            </article>
+
+
+            <article class="feature-card">
+
+              <h3>
+                Meta financeira
+              </h3>
+
+              <p>
+                Critério utilizado para determinar
+                se uma oportunidade é interessante.
+              </p>
+
+            </article>
+
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- 05 PARSER -->
+
+    <section class="case-section">
+
+      <div class="container case-section-grid">
+
+        <div>
+
+          <p class="case-section-number">
+            05
+          </p>
+
+          <h2 class="case-section-title">
+            Interpretação das promoções
+          </h2>
+
+        </div>
+
+
+        <div class="case-content">
+
+          <p>
+
+            O parser extrai informações relevantes
+            dos conteúdos encontrados sem assumir
+            dados que não estejam suficientemente
+            claros na fonte.
+
+          </p>
+
+
+          <p>
+
+            Uma expressão como “30 mil milhas bônus”,
+            por exemplo, não é automaticamente
+            interpretada como “30% de bônus”.
+
+          </p>
+
+
+          <div class="case-highlight">
+
+            <strong>
+              Princípio
+            </strong>
+
+            Quando a informação não é confiável,
+            o sistema prefere não inventar um valor.
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- 06 IDEMPOTÊNCIA -->
+
+    <section class="case-section">
+
+      <div class="container case-section-grid">
+
+        <div>
+
+          <p class="case-section-number">
+            06
+          </p>
+
+          <h2 class="case-section-title">
+            Deduplicação e idempotência
+          </h2>
+
+        </div>
+
+
+        <div class="case-content">
+
+          <p>
+
+            Um monitor recorrente precisa impedir
+            que a mesma publicação seja processada
+            e alertada repetidamente.
+
+          </p>
+
+
+          <p>
+
+            Os links processados são persistidos,
+            mas a ordem das operações foi desenhada
+            para evitar perda de oportunidades.
+
+          </p>
+
+
+          <div class="case-highlight">
+
+            <strong>
+              Ordem segura
+            </strong>
+
+            processamento → cálculo →
+            persistência → marcação como visto.
+          </div>
+
+
+          <p>
+
+            Se a persistência de uma oportunidade
+            falhar, o item não é marcado como concluído
+            e poderá ser processado novamente em uma
+            execução futura.
+
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- 07 PERSISTÊNCIA -->
+
+    <section class="case-section">
+
+      <div class="container case-section-grid">
+
+        <div>
+
+          <p class="case-section-number">
+            07
+          </p>
+
+          <h2 class="case-section-title">
+            Persistência
+          </h2>
+
+        </div>
+
+
+        <div class="case-content">
+
+          <p>
+
+            O projeto utiliza JSON e JSONL como
+            armazenamento local, uma decisão proporcional
+            ao escopo single-user e ao volume atual
+            da aplicação.
+
+          </p>
+
+
+          <div class="feature-grid">
+
+
+            <article class="feature-card">
+
+              <h3>
+                Configuração
+              </h3>
+
+              <p>
+                Preferências e parâmetros utilizados
+                pelas regras de negócio.
+              </p>
+
+            </article>
+
+
+            <article class="feature-card">
+
+              <h3>
+                Oportunidades
+              </h3>
+
+              <p>
+                Histórico das oportunidades
+                identificadas pelo monitor.
+              </p>
+
+            </article>
+
+
+            <article class="feature-card">
+
+              <h3>
+                Deduplicação
+              </h3>
+
+              <p>
+                Registro dos links já processados.
+              </p>
+
+            </article>
+
+
+            <article class="feature-card">
+
+              <h3>
+                Última varredura
+              </h3>
+
+              <p>
+                Estado utilizado para indicar a
+                atualização mais recente do monitor.
+              </p>
+
+            </article>
+
+
+          </div>
+
+
+          <p>
+
+            Arquivos JSON críticos utilizam escrita
+            por arquivo temporário seguida de
+            substituição do destino, reduzindo o
+            risco de corrupção por escrita incompleta.
+
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- 08 ACTIONS STATE -->
+
+    <section class="case-section">
+
+      <div class="container case-section-grid">
+
+        <div>
+
+          <p class="case-section-number">
+            08
+          </p>
+
+          <h2 class="case-section-title">
+            Estado entre execuções
+          </h2>
+
+        </div>
+
+
+        <div class="case-content">
+
+          <p>
+
+            Um dos desafios técnicos do projeto surgiu
+            ao automatizar o monitor com GitHub Actions:
+            o filesystem dos runners é efêmero.
+
+          </p>
+
+
+          <p>
+
+            Para não perder o histórico operacional
+            a cada nova execução, código e estado foram
+            separados em branches diferentes.
+
+          </p>
+
+
+          <div class="case-highlight">
+
+            <strong>
+              Estratégia adotada
+            </strong>
+
+            main → código da aplicação<br>
+            state → estado operacional
+          </div>
+
+
+          <p>
+
+            O workflow restaura a branch de estado,
+            executa o monitor, atualiza os arquivos e
+            persiste novamente o resultado.
+
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- 09 DASHBOARD SYNC -->
+
+    <section class="case-section">
+
+      <div class="container case-section-grid">
+
+        <div>
+
+          <p class="case-section-number">
+            09
+          </p>
+
+          <h2 class="case-section-title">
+            Sincronização do dashboard
+          </h2>
+
+        </div>
+
+
+        <div class="case-content">
+
+          <p>
+
+            Durante o desenvolvimento foi identificado
+            um problema de consistência: o monitor
+            automático podia possuir dados mais recentes
+            que o dashboard local.
+
+          </p>
+
+
+          <p>
+
+            A solução foi criar uma camada específica
+            de sincronização de estado.
+
+          </p>
+
+
+          <div class="case-highlight">
+
+            <strong>
+              Fluxo
+            </strong>
+
+            GitHub Actions → branch state →
+            state_sync.py → storage local →
+            dashboard.
+          </div>
+
+
+          <p>
+
+            Os timestamps são comparados antes da
+            atualização. Se o estado remoto for mais
+            recente, o local é atualizado. Se o estado
+            local for igual ou mais recente, ele é
+            preservado.
+
+          </p>
+
+
+          <p>
+
+            Caso o GitHub esteja indisponível,
+            os dados locais continuam disponíveis.
+
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- 10 DASHBOARD -->
+
+    <section class="case-section">
+
+      <div class="container case-section-grid">
+
+        <div>
+
+          <p class="case-section-number">
+            10
+          </p>
+
+          <h2 class="case-section-title">
+            Dashboard
+          </h2>
+
+        </div>
+
+
+        <div class="case-content">
+
+          <p>
+
+            A interface foi construída com Streamlit
+            para permitir acompanhamento rápido e
+            configuração do monitor.
+
+          </p>
+
+
+          <div class="feature-grid">
+
+
+            <article class="feature-card">
+
+              <h3>
+                KPIs
+              </h3>
+
+              <p>
+                Pontos disponíveis, oportunidades,
+                meta financeira e última varredura.
+              </p>
+
+            </article>
+
+
+            <article class="feature-card">
+
+              <h3>
+                Simulador
+              </h3>
+
+              <p>
+                Comparação entre LATAM, Smiles
+                e Azul.
+              </p>
+
+            </article>
+
+
+            <article class="feature-card">
+
+              <h3>
+                Histórico
+              </h3>
+
+              <p>
+                Visualização das oportunidades
+                processadas pelo monitor.
+              </p>
+
+            </article>
+
+
+            <article class="feature-card">
+
+              <h3>
+                Sincronização
+              </h3>
+
+              <p>
+                Atualização do estado remoto
+                diretamente pela interface.
+              </p>
+
+            </article>
+
+
+          </div>
+
+
+          <p>
+
+            O dashboard possui tema claro e escuro
+            e layout responsivo, com KPIs adaptados
+            para desktop, tablet e dispositivos móveis.
+
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- 11 TELEGRAM -->
+
+    <section class="case-section">
+
+      <div class="container case-section-grid">
+
+        <div>
+
+          <p class="case-section-number">
+            11
+          </p>
+
+          <h2 class="case-section-title">
+            Alertas via Telegram
+          </h2>
+
+        </div>
+
+
+        <div class="case-content">
+
+          <p>
+
+            O Telegram funciona como camada de
+            notificação para oportunidades aprovadas.
+
+          </p>
+
+
+          <p>
+
+            As credenciais são carregadas exclusivamente
+            por variáveis de ambiente e o sistema trata
+            timeout, falhas HTTP, erros de rede e
+            indisponibilidade da API.
+
+          </p>
+
+
+          <div class="case-highlight">
+
+            <strong>
+              Resiliência
+            </strong>
+
+            Uma falha no Telegram não remove uma
+            oportunidade que já foi persistida.
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- 12 ARQUITETURA -->
+
+    <section
+      class="case-section"
+      id="arquitetura"
+    >
+
+      <div class="container case-section-grid">
+
+        <div>
+
+          <p class="case-section-number">
+            12
+          </p>
+
+          <h2 class="case-section-title">
+            Arquitetura
+          </h2>
+
+        </div>
+
+
+        <div class="case-content">
+
+          <p>
+
+            O projeto utiliza uma arquitetura modular,
+            mantendo regras de negócio separadas das
+            integrações e da interface.
+
+          </p>
+
+
+          <div class="feature-grid">
+
+
+            <article class="feature-card">
+
+              <h3>
+                Sources
+              </h3>
+
+              <p>
+                Coleta HTTP e RSS com timeout,
+                retries e tratamento de falhas.
+              </p>
+
+            </article>
+
+
+            <article class="feature-card">
+
+              <h3>
+                Parser
+              </h3>
+
+              <p>
+                Interpretação das informações
+                publicadas nas fontes monitoradas.
+              </p>
+
+            </article>
+
+
+            <article class="feature-card">
+
+              <h3>
+                Calculations
+              </h3>
+
+              <p>
+                Funções responsáveis pelas
+                regras financeiras e decisões.
+              </p>
+
+            </article>
+
+
+            <article class="feature-card">
+
+              <h3>
+                Storage
+              </h3>
+
+              <p>
+                Persistência e acesso ao estado
+                operacional da aplicação.
+              </p>
+
+            </article>
+
+
+            <article class="feature-card">
+
+              <h3>
+                State Sync
+              </h3>
+
+              <p>
+                Sincronização entre o estado remoto
+                e o dashboard local.
+              </p>
+
+            </article>
+
+
+            <article class="feature-card">
+
+              <h3>
+                Dashboard
+              </h3>
+
+              <p>
+                Camada de apresentação construída
+                com Streamlit.
+              </p>
+
+            </article>
+
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- 13 CI -->
+
+    <section class="case-section">
+
+      <div class="container case-section-grid">
+
+        <div>
+
+          <p class="case-section-number">
+            13
+          </p>
+
+          <h2 class="case-section-title">
+            CI e automação
+          </h2>
+
+        </div>
+
+
+        <div class="case-content">
+
+          <p>
+
+            Integração contínua e execução operacional
+            são tratadas como responsabilidades distintas.
+
+          </p>
+
+
+          <div class="feature-grid">
+
+
+            <article class="feature-card">
+
+              <h3>
+                ci.yml
+              </h3>
+
+              <p>
+                Executa Ruff e Pytest em push
+                e pull request.
+              </p>
+
+            </article>
+
+
+            <article class="feature-card">
+
+              <h3>
+                monitor.yml
+              </h3>
+
+              <p>
+                Executa automaticamente o monitor
+                em horários programados e também
+                permite execução manual.
+              </p>
+
+            </article>
+
+
+          </div>
+
+
+          <div class="case-highlight">
+
+            <strong>
+              Separação de responsabilidades
+            </strong>
+
+            CI valida o software.<br>
+            O workflow de monitoramento executa
+            a operação automatizada.
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- 14 TESTES -->
+
+    <section class="case-section">
+
+      <div class="container case-section-grid">
+
+        <div>
+
+          <p class="case-section-number">
+            14
+          </p>
+
+          <h2 class="case-section-title">
+            Testes e qualidade
+          </h2>
+
+        </div>
+
+
+        <div class="case-content">
+
+          <div class="case-highlight">
+
+            <strong>
+              50 testes automatizados
+            </strong>
+
+            A suíte valida regras de negócio,
+            parser, persistência, integrações,
+            deduplicação e sincronização.
+          </div>
+
+
+          <div class="feature-grid">
+
+
+            <article class="feature-card">
+
+              <h3>
+                Pytest
+              </h3>
+
+              <p>
+                Validação automatizada dos
+                comportamentos críticos.
+              </p>
+
+            </article>
+
+
+            <article class="feature-card">
+
+              <h3>
+                Ruff
+              </h3>
+
+              <p>
+                Análise estática e padronização
+                do código Python.
+              </p>
+
+            </article>
+
+
+            <article class="feature-card">
+
+              <h3>
+                Mocks
+              </h3>
+
+              <p>
+                Testes não dependem do Google News
+                ou Telegram reais.
+              </p>
+
+            </article>
+
+
+            <article class="feature-card">
+
+              <h3>
+                CI
+              </h3>
+
+              <p>
+                Testes e lint executados
+                automaticamente no GitHub.
+              </p>
+
+            </article>
+
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- 15 SEGURANÇA -->
+
+    <section class="case-section">
+
+      <div class="container case-section-grid">
+
+        <div>
+
+          <p class="case-section-number">
+            15
+          </p>
+
+          <h2 class="case-section-title">
+            Segurança e confiabilidade
+          </h2>
+
+        </div>
+
+
+        <div class="case-content">
+
+          <div class="feature-grid">
+
+
+            <article class="feature-card">
+
+              <h3>
+                Secrets
+              </h3>
+
+              <p>
+                Tokens permanecem fora do código
+                e são carregados pelo ambiente.
+              </p>
+
+            </article>
+
+
+            <article class="feature-card">
+
+              <h3>
+                HTTP
+              </h3>
+
+              <p>
+                Timeout, retries e tratamento
+                controlado de falhas externas.
+              </p>
+
+            </article>
+
+
+            <article class="feature-card">
+
+              <h3>
+                JSON seguro
+              </h3>
+
+              <p>
+                Escrita por arquivo temporário
+                antes da substituição.
+              </p>
+
+            </article>
+
+
+            <article class="feature-card">
+
+              <h3>
+                Logging
+              </h3>
+
+              <p>
+                Operações e falhas registradas
+                sem exposição dos tokens.
+              </p>
+
+            </article>
+
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- 16 LIMITAÇÕES -->
+
+    <section class="case-section">
+
+      <div class="container case-section-grid">
+
+        <div>
+
+          <p class="case-section-number">
+            16
+          </p>
+
+          <h2 class="case-section-title">
+            Limitações
+          </h2>
+
+        </div>
+
+
+        <div class="case-content">
+
+          <p>
+
+            O sistema utiliza fontes públicas e,
+            portanto, depende da disponibilidade
+            e da qualidade do conteúdo publicado
+            por terceiros.
+
+          </p>
+
+
+          <p>
+
+            Ele não executa transferências, compra
+            ou venda de milhas e não realiza
+            operações financeiras.
+
+          </p>
+
+
+          <div class="case-highlight">
+
+            <strong>
+              Papel da aplicação
+            </strong>
+
+            Monitoramento e apoio à decisão.
+            A confirmação dos termos oficiais de
+            uma promoção continua sendo necessária.
+
+          </div>
+
+
+          <p>
+
+            O dashboard permanece local. Caso seja
+            publicado no futuro com ações operacionais
+            habilitadas, autenticação deverá ser
+            avaliada antes de sua disponibilização.
+
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- 17 RESULTADO -->
+
+    <section class="case-section">
+
+      <div class="container case-section-grid">
+
+        <div>
+
+          <p class="case-section-number">
+            17
+          </p>
+
+          <h2 class="case-section-title">
+            Resultado
+          </h2>
+
+        </div>
+
+
+        <div class="case-content">
+
+          <p>
+
+            O Monitor de Milhas evoluiu de uma
+            consulta manual recorrente para um fluxo
+            automatizado capaz de coletar, interpretar,
+            avaliar, persistir e comunicar oportunidades.
+
+          </p>
+
+
+          <div class="feature-grid">
+
+
+            <article class="feature-card">
+
+              <h3>
+                Automação
+              </h3>
+
+              <p>
+                Monitoramento periódico por
+                GitHub Actions.
+              </p>
+
+            </article>
+
+
+            <article class="feature-card">
+
+              <h3>
+                Confiabilidade
+              </h3>
+
+              <p>
+                Deduplicação, idempotência,
+                persistência e sincronização.
+              </p>
+
+            </article>
+
+
+            <article class="feature-card">
+
+              <h3>
+                Integrações
+              </h3>
+
+              <p>
+                RSS, HTTP, GitHub e Telegram.
+              </p>
+
+            </article>
+
+
+            <article class="feature-card">
+
+              <h3>
+                Qualidade
+              </h3>
+
+              <p>
+                50 testes, Ruff e CI.
+              </p>
+
+            </article>
+
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- FINAL -->
+
+    <section class="case-final">
+
+      <div class="container">
+
+        <div class="case-final-card">
+
+          <div>
+
+            <p class="eyebrow">
+              Automação orientada a decisão
+            </p>
+
+            <h2>
+              Da coleta automática ao alerta
+              de uma oportunidade relevante.
+            </h2>
+
+            <p>
+
+              O projeto combina automação, integrações,
+              regras de negócio e engenharia de software
+              em um fluxo recorrente e confiável.
+
+            </p>
+
+          </div>
+
+
+          <div class="case-final-actions">
+
+            <a
+              class="button button-primary"
+              href="https://github.com/Ibjunior01/Monitor_Milhas"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Ver código no GitHub ↗
+            </a>
+
+            <a
+              class="button button-secondary"
+              href="index.html"
+            >
+              Outros projetos
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+  </main>
+
+
+
+  <!-- FOOTER -->
+
+  <footer class="site-footer">
+
+    <div class="container footer-inner">
+
+      <p>
+        Portfólio profissional —
+        Full Stack, Automação, IA e Dados.
+      </p>
+
+      <a href="#topo">
+        Voltar ao topo ↑
+      </a>
+
+    </div>
+
+  </footer>
+
+
+
+  <!-- JS -->
+
+  <script src="../assets/js/header.js"></script>
+  <script src="../assets/js/navigation.js"></script>
+  <script src="../assets/js/main.js"></script>
+
+
+</body>
+
+</html>

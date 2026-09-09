@@ -58,6 +58,32 @@ O projeto inclui gestão de usuários, empresas, ordens de serviço, prioridades
 
 ---
 
+### Agente de IA para Instagram
+
+API desenvolvida para integrar um fluxo automatizado de atendimento e qualificação de leads com inteligência artificial generativa.
+
+**Principais tecnologias:**
+
+- Python;
+- Flask;
+- Google Gemini;
+- Make.com;
+- REST API;
+- Pytest;
+- Ruff;
+- Docker;
+- Gunicorn;
+- GitHub Actions.
+
+O projeto possui memória conversacional isolada por usuário, validação de requisições, autenticação por API Key, rate limiting, tratamento de falhas externas e testes automatizados.
+
+**Status:** Concluído
+
+[Ver case no portfólio](projetos/agente-ia-instagram.html)  
+[Ver código no GitHub](https://github.com/Ibjunior01/Agente_IA_Instagram)
+
+---
+
 ### DataBoard Reports
 
 Aplicação web para análise automática de arquivos CSV e Excel, desenvolvida para interpretar estruturas tabulares sem depender de uma ordem fixa de colunas.
@@ -93,29 +119,39 @@ https://ibermon-portfolio.vercel.app/projetos/databoard-reports.html
 
 ---
 
-### Agente de IA para Instagram
+### Monitor de Milhas
 
-API desenvolvida para integrar um fluxo automatizado de atendimento e qualificação de leads com inteligência artificial generativa.
+Sistema automatizado em Python para monitoramento de promoções de transferência de pontos, com coleta de fontes públicas, interpretação de oportunidades, regras de negócio, persistência e alertas via Telegram.
 
-**Principais tecnologias:**
+O projeto utiliza uma arquitetura modular para separar coleta, parser, cálculos, persistência, sincronização e interface, além de manter o estado operacional entre execuções automatizadas do GitHub Actions.
 
-- Python;
-- Flask;
-- Google Gemini;
-- Make.com;
-- REST API;
-- Pytest;
-- Ruff;
-- Docker;
-- Gunicorn;
-- GitHub Actions.
+**Principais recursos:**
 
-O projeto possui memória conversacional isolada por usuário, validação de requisições, autenticação por API Key, rate limiting, tratamento de falhas externas e testes automatizados.
+- coleta automatizada de fontes públicas;
+- filtros de recência;
+- interpretação de promoções;
+- regras financeiras;
+- deduplicação e idempotência;
+- persistência em JSON/JSONL;
+- escrita segura de estado;
+- sincronização entre GitHub e dashboard;
+- dashboard em Streamlit;
+- tema claro e escuro;
+- responsividade;
+- alertas via Telegram;
+- execução agendada com GitHub Actions;
+- CI com Ruff e Pytest;
+- 50 testes automatizados.
+
+**Stack:** Python, Streamlit, Pandas, Altair, Requests, Feedparser, Telegram Bot API, Pytest, Ruff e GitHub Actions.
 
 **Status:** Concluído
 
-[Ver case no portfólio](projetos/agente-ia-instagram.html)  
-[Ver código no GitHub](https://github.com/Ibjunior01/Agente_IA_Instagram)
+**Repositório:**  
+https://github.com/Ibjunior01/Monitor_Milhas
+
+**Case:**  
+https://ibermon-portfolio.vercel.app/projetos/monitor-milhas.html
 
 ---
 
@@ -230,9 +266,11 @@ O JavaScript é utilizado para:
 
 ```text
 portfolio/
-│
+
 ├── index.html
 ├── README.md
+├── robots.txt
+├── sitemap.xml
 │
 ├── assets/
 │   │
@@ -257,12 +295,17 @@ portfolio/
 │   │   └── projects-page.js
 │   │
 │   └── images/
+│       ├── og/
+│       │   └── portfolio-og.png
+│       │
 │       └── projects/
 │
 ├── projetos/
 │   ├── index.html
 │   ├── serviceflow.html
 │   ├── agente-ia-instagram.html
+│   ├── databoard-reports.html
+│   ├── monitor-milhas.html
 │   ├── pilates.html
 │   └── gestao-estudos.html
 │

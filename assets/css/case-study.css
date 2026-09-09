@@ -887,3 +887,26 @@
   }
 
 }
+
+/* Case final — tema claro */
+
+[data-theme="light"] .case-final-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
+}
+
+[data-theme="light"] .case-final-card h2,
+[data-theme="light"] .case-final-card p {
+  color: var(--color-text);
+}
+
+[data-theme="light"] .case-final-card .eyebrow {
+  color: var(--color-primary);
+}
+
+[data-theme="light"] .case-final-card .button-secondary {
+  background: transparent;
+  color: var(--color-text);
+  border-color: var(--color-border);
+}
