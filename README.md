@@ -111,6 +111,10 @@ O sistema identifica semanticamente campos como datas, valores monetários, perc
 
 **Status:** Concluído
 
+**Sistema**
+
+https://monitormilhas.streamlit.app/
+
 **Repositório:**  
 https://github.com/Ibjunior01/databoard-reports
 
@@ -146,6 +150,9 @@ O projeto utiliza uma arquitetura modular para separar coleta, parser, cálculos
 **Stack:** Python, Streamlit, Pandas, Altair, Requests, Feedparser, Telegram Bot API, Pytest, Ruff e GitHub Actions.
 
 **Status:** Concluído
+**Sistema:**
+
+https://monitormilhas.streamlit.app/
 
 **Repositório:**  
 https://github.com/Ibjunior01/Monitor_Milhas
