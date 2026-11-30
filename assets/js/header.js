@@ -48,17 +48,14 @@
       <a
         class="brand"
         href="${routes.home}"
-        aria-label="Página inicial"
+        aria-label="Ibermon — Página inicial"
       >
-        <span
-          class="brand-mark"
-          aria-hidden="true"
-        >
-          ●
+        <span class="brand-wordmark" aria-hidden="true">
+          ibermon<span class="brand-accent">.</span>
         </span>
 
-        <span class="brand-text">
-          Portfólio
+        <span class="brand-descriptor" aria-hidden="true">
+          Organic Engineering
         </span>
       </a>
 
@@ -99,6 +96,7 @@
           href="${routes.contact}"
         >
           Contato
+          <span aria-hidden="true">↗</span>
         </a>
 
       </nav>

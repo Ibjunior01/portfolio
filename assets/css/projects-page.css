@@ -61,7 +61,8 @@
     1px solid
     var(--color-border);
 
-  border-radius: 999px;
+  border-radius:
+    var(--radius-button);
 
   background:
     var(--color-surface);

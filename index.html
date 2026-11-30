@@ -14,6 +14,9 @@
     Portfólio | Desenvolvedor Full Stack, Automação e IA
   </title>
 
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
   <meta
     name="description"
     content="Portfólio de Desenvolvedor Full Stack com projetos em Python, JavaScript, React, APIs, automação, inteligência artificial e dados aplicados a problemas reais."
@@ -21,7 +24,7 @@
 
   <meta
     name="theme-color"
-    content="#0f172a"
+    content="#F4F1E8"
   >
 
 
@@ -111,26 +114,8 @@
 
   <!-- TEMA -->
 
-  <script>
-    (() => {
-      const savedTheme =
-        localStorage.getItem("portfolio-theme");
-
-      const prefersDark =
-        window.matchMedia(
-          "(prefers-color-scheme: dark)"
-        ).matches;
-
-      const theme =
-        savedTheme ||
-        (prefersDark ? "dark" : "light");
-
-      document.documentElement.setAttribute(
-        "data-theme",
-        theme
-      );
-    })();
-  </script>
+  <!-- TEMA -->
+  <script src="assets/js/theme-init.js"></script>
 
 
   <!-- CSS -->

@@ -1,18 +1,52 @@
+
+/* ==================================================
+   IBERMON — UI COMPONENTS
+   Organic Engineering v2.0
+   ================================================== */
+
+
+/* ==================================================
+   01. BUTTONS
+   ================================================== */
+
 .button {
   display: inline-flex;
-  min-height: 46px;
+
+  min-height: 48px;
+
   align-items: center;
   justify-content: center;
-  gap: var(--space-2);
-  padding: 0 var(--space-5);
+
+  gap: var(--space-3);
+  padding: 0 var(--space-6);
+
   border: 1px solid transparent;
-  border-radius: var(--radius-md);
+  border-radius: 2px;
+
+  font-family: var(--font-sans);
+  font-size: var(--text-sm);
   font-weight: 700;
+  line-height: 1.4;
+
+  cursor: pointer;
+
+  transition:
+    background-color var(--duration-normal) var(--ease-standard),
+    color var(--duration-normal) var(--ease-standard),
+    border-color var(--duration-normal) var(--ease-standard),
+    transform var(--duration-normal) var(--ease-expressive);
 }
 
 .button:hover {
-  transform: translateY(-1px);
+  transform: translateY(-2px);
 }
+
+.button:active {
+  transform: translateY(0);
+}
+
+
+/* Primary button */
 
 .button-primary {
   background: var(--color-primary);
@@ -23,142 +57,294 @@
   background: var(--color-primary-hover);
 }
 
+
+/* Secondary button */
+
 .button-secondary {
-  border-color: var(--color-border);
-  background: var(--color-surface);
+  border-color: var(--color-primary);
+  background: transparent;
   color: var(--color-text);
 }
 
 .button-secondary:hover {
   border-color: var(--color-primary);
-  background: var(--color-surface-muted);
+  background: var(--color-primary-soft);
 }
+
+
+/* Accent button */
+
+.button-accent {
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+}
+
+.button-accent:hover {
+  background: var(--color-accent-hover);
+}
+
+
+/* ==================================================
+   02. TEXT LINKS
+   ================================================== */
 
 .text-link {
   display: inline-flex;
+
   align-items: center;
   gap: var(--space-2);
+
   color: var(--color-primary);
-  font-weight: 750;
+
+  font-family: var(--font-sans);
+  font-size: var(--text-sm);
+  font-weight: 700;
+
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: 5px;
+
+  transition:
+    color var(--duration-normal) var(--ease-standard),
+    text-decoration-color var(--duration-normal) var(--ease-standard);
 }
 
 .text-link:hover {
-  gap: var(--space-3);
+  color: var(--color-accent);
+  text-decoration-color: currentColor;
 }
 
+
+/* ==================================================
+   03. EDITORIAL LABELS
+   ================================================== */
+
 .eyebrow {
+  display: flex;
+
+  align-items: center;
+  gap: var(--space-3);
+
   margin-bottom: var(--space-4);
-  color: var(--color-primary);
+
+  color: var(--color-accent);
+
+  font-family: var(--font-mono);
   font-size: var(--text-xs);
-  font-weight: 850;
-  letter-spacing: 0.13em;
+  font-weight: 500;
+
+  line-height: 1.5;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
 }
+
+.eyebrow::before {
+  width: 6px;
+  height: 6px;
+
+  flex-shrink: 0;
+
+  background: currentColor;
+
+  content: "";
+}
+
+
+/* ==================================================
+   04. BASE CARDS
+   ================================================== */
 
 .project-card,
 .expertise-card,
 .solution-card {
   border: 1px solid var(--color-border);
   background: var(--color-surface);
-  box-shadow: var(--shadow-sm);
+
+  box-shadow: none;
+
+  border-radius: 2px;
+
+  transition:
+    border-color var(--duration-normal) var(--ease-standard),
+    background-color var(--duration-normal) var(--ease-standard),
+    transform var(--duration-normal) var(--ease-expressive);
 }
+
+
+/* ==================================================
+   05. PROJECT CARDS
+   ================================================== */
 
 .project-card {
   display: flex;
+
   min-height: 420px;
+
   flex-direction: column;
+
   padding: var(--space-8);
-  border-radius: var(--radius-lg);
 }
 
 .project-card:hover {
   border-color: var(--color-primary);
-  box-shadow: var(--shadow-md);
   transform: translateY(-3px);
 }
 
 .project-card-top {
   display: flex;
+
   align-items: flex-start;
   justify-content: space-between;
+
+  flex-wrap: wrap;
+
   gap: var(--space-4);
+
   margin-bottom: var(--space-8);
 }
 
 .project-category {
-  color: var(--color-text-muted);
-  font-size: var(--text-sm);
-  font-weight: 700;
+  color: var(--color-accent);
+
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 500;
+
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
 }
 
 .project-card h3 {
   margin-bottom: var(--space-4);
-  font-size: var(--text-2xl);
+
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3vw, 2.6rem);
+  font-weight: 400;
+
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+
+  overflow-wrap: anywhere;
 }
 
 .project-problem {
   margin-bottom: var(--space-6);
+
+  font-size: var(--text-sm);
+  line-height: var(--leading-relaxed);
 }
 
 .project-label {
   display: block;
+
   margin-bottom: var(--space-2);
+
   color: var(--color-text);
+
+  font-family: var(--font-mono);
   font-size: var(--text-xs);
-  font-weight: 850;
-  letter-spacing: 0.08em;
+  font-weight: 600;
+
+  letter-spacing: 0.06em;
   text-transform: uppercase;
 }
 
+
+/* ==================================================
+   06. TECHNOLOGY TAGS
+   ================================================== */
+
 .project-stack {
   display: flex;
+
   flex-wrap: wrap;
+
   gap: var(--space-2);
+
   margin: auto 0 var(--space-8);
+
   list-style: none;
 }
 
 .project-stack li,
 .tag-list li {
   border: 1px solid var(--color-border);
-  border-radius: 999px;
-  background: var(--color-background);
+  border-radius: 2px;
+
+  background: transparent;
   color: var(--color-text-muted);
-  font-size: var(--text-sm);
+
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 400;
+
+  line-height: 1.5;
+
+  overflow-wrap: anywhere;
 }
 
 .project-stack li {
-  padding: 0.35rem 0.7rem;
+  padding: 0.35rem 0.65rem;
 }
+
+
+/* ==================================================
+   07. PROJECT FOOTER
+   ================================================== */
 
 .project-footer {
   display: flex;
+
   align-items: center;
   justify-content: space-between;
+
+  flex-wrap: wrap;
+
   gap: var(--space-4);
-  border-top: 1px solid var(--color-border);
+
   padding-top: var(--space-5);
+
+  border-top: 1px solid var(--color-border);
 }
+
+
+/* ==================================================
+   08. STATUS INDICATORS
+   ================================================== */
 
 .status-badge {
   display: inline-flex;
+
   align-items: center;
   gap: var(--space-2);
-  padding: 0.42rem 0.7rem;
-  border-radius: 999px;
+
+  padding: 0.35rem 0.55rem;
+
+  border-radius: 2px;
+
+  font-family: var(--font-mono);
   font-size: var(--text-xs);
-  font-weight: 850;
-  letter-spacing: 0.04em;
+  font-weight: 500;
+
+  letter-spacing: 0.02em;
   text-transform: uppercase;
+
   white-space: nowrap;
 }
 
 .status-badge::before {
-  width: 0.45rem;
-  height: 0.45rem;
+  width: 6px;
+  height: 6px;
+
+  flex-shrink: 0;
+
   border-radius: 50%;
+
   content: "";
 }
+
+
+/* Completed */
 
 .status-concluido {
   background: var(--color-success-soft);
@@ -169,6 +355,9 @@
   background: var(--color-success);
 }
 
+
+/* In development */
+
 .status-desenvolvimento {
   background: var(--color-progress-soft);
   color: var(--color-progress);
@@ -177,6 +366,9 @@
 .status-desenvolvimento::before {
   background: var(--color-progress);
 }
+
+
+/* Roadmap */
 
 .status-roadmap {
   background: var(--color-roadmap-soft);
@@ -187,36 +379,67 @@
   background: var(--color-roadmap);
 }
 
+
+/* ==================================================
+   09. EXPERTISE CARDS
+   ================================================== */
+
 .expertise-card {
   padding: var(--space-8);
-  border-radius: var(--radius-lg);
+
+  border-top: 2px solid var(--color-primary);
 }
 
 .expertise-icon {
   display: grid;
-  width: 44px;
-  height: 44px;
+
+  width: 48px;
+  height: 48px;
+
   margin-bottom: var(--space-6);
+
   place-items: center;
-  border-radius: var(--radius-md);
-  background: var(--color-primary-soft);
-  color: var(--color-primary);
+
+  border: 1px solid var(--color-border);
+  border-radius: 2px;
+
+  background: transparent;
+  color: var(--color-accent);
+
+  font-family: var(--font-mono);
   font-size: var(--text-lg);
-  font-weight: 900;
+  font-weight: 600;
 }
 
 .expertise-card h3 {
   margin-bottom: var(--space-3);
+
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 2.8vw, 2.2rem);
+  font-weight: 400;
+
+  line-height: 1.15;
 }
 
 .expertise-card p {
   margin-bottom: var(--space-6);
+
+  font-size: var(--text-sm);
+  line-height: var(--leading-relaxed);
 }
+
+
+/* ==================================================
+   10. TAG LIST
+   ================================================== */
 
 .tag-list {
   display: flex;
+
   flex-wrap: wrap;
+
   gap: var(--space-2);
+
   list-style: none;
 }
 
@@ -224,11 +447,83 @@
   padding: 0.3rem 0.65rem;
 }
 
+
+/* ==================================================
+   11. SOLUTION CARDS
+   ================================================== */
+
 .solution-card {
   padding: var(--space-8);
-  border-radius: var(--radius-lg);
+
+  border-top: 2px solid var(--color-accent);
 }
 
 .solution-card h3 {
   margin-bottom: var(--space-3);
+
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 2.8vw, 2.2rem);
+  font-weight: 400;
+
+  line-height: 1.15;
+}
+
+
+/* ==================================================
+   12. EDITORIAL UTILITIES
+   ================================================== */
+
+.editorial-index {
+  display: inline-block;
+
+  color: var(--color-accent);
+
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 500;
+
+  letter-spacing: 0.1em;
+}
+
+.editorial-divider {
+  width: 100%;
+  height: 1px;
+
+  border: 0;
+  background: var(--color-border);
+}
+
+.editorial-caption {
+  color: var(--color-text-muted);
+
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+
+  line-height: 1.6;
+  letter-spacing: 0.04em;
+}
+
+
+/* ==================================================
+   13. TOUCH DEVICES
+   ================================================== */
+
+@media (hover: none) {
+  .button:hover,
+  .project-card:hover {
+    transform: none;
+  }
+}
+
+
+/* ==================================================
+   14. REDUCED MOTION
+   ================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .button:hover,
+  .button:active,
+  .project-card:hover {
+    transform: none;
+  }
 }

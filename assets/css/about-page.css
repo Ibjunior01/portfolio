@@ -428,7 +428,7 @@
     var(--color-border);
 
   border-radius:
-    999px;
+    var(--radius-tag);
 
   background:
     var(--color-background);

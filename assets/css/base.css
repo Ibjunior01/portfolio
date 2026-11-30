@@ -1,22 +1,45 @@
+
+/* ==================================================
+   IBERMON — GLOBAL STYLES
+   Organic Engineering
+   ================================================== */
+
+@import url("./fonts.css");
+
+/* 01. Documento */
+
 body {
   min-width: 320px;
+
   background: var(--color-background);
   color: var(--color-text);
+
   font-family: var(--font-sans);
   font-size: var(--text-base);
-  line-height: 1.6;
+  line-height: var(--leading-relaxed);
+
   -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 body.menu-open {
   overflow: hidden;
 }
 
+/* 02. Tipografia */
+
 h1,
 h2,
 h3 {
-  line-height: 1.12;
-  letter-spacing: -0.03em;
+  color: var(--color-text);
+  line-height: var(--leading-tight);
+}
+
+h1,
+h2 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: -0.02em;
 }
 
 h1 {
@@ -28,12 +51,44 @@ h2 {
 }
 
 h3 {
+  font-family: var(--font-sans);
   font-size: var(--text-xl);
+  font-weight: 700;
+  letter-spacing: -0.025em;
 }
 
 p {
   color: var(--color-text-muted);
 }
+
+/* 03. Tipografia de apoio */
+
+.text-display {
+  font-family: var(--font-display);
+  font-weight: 400;
+}
+
+.text-mono,
+code,
+pre,
+kbd,
+samp {
+  font-family: var(--font-mono);
+}
+
+.text-accent {
+  color: var(--color-accent);
+}
+
+.text-muted {
+  color: var(--color-text-muted);
+}
+
+.text-italic {
+  font-style: italic;
+}
+
+/* 04. Interações */
 
 a,
 button {
@@ -44,29 +99,54 @@ button {
     transform var(--transition);
 }
 
-a:focus-visible,
-button:focus-visible {
-  outline: 3px solid rgba(29, 78, 216, 0.35);
+/* 05. Acessibilidade */
+
+:focus-visible {
+  outline: 3px solid var(--color-accent);
   outline-offset: 4px;
 }
 
 ::selection {
-  background: var(--color-primary-soft);
+  background: var(--color-accent-soft);
   color: var(--color-text);
 }
 
+/* 06. Navegação assistiva */
+
 .skip-link {
   position: fixed;
+
   top: var(--space-4);
   left: var(--space-4);
+
   z-index: 999;
+
   transform: translateY(-200%);
+
   padding: var(--space-3) var(--space-4);
   border-radius: var(--radius-sm);
+
   background: var(--color-surface-dark);
-  color: white;
+  color: var(--brand-ivory);
 }
 
 .skip-link:focus {
   transform: translateY(0);
+}
+
+/* 07. Preferência por movimento reduzido */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

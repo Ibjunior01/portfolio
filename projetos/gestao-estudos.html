@@ -17,7 +17,7 @@
 
   <meta
     name="theme-color"
-    content="#f8fafc"
+    content="#F4F1E8"
   >
 
   <title>
@@ -27,29 +27,7 @@
 
   <!-- TEMA -->
 
-  <script>
-    (() => {
-
-      const savedTheme =
-        localStorage.getItem("portfolio-theme");
-
-      const prefersDark =
-        window.matchMedia(
-          "(prefers-color-scheme: dark)"
-        ).matches;
-
-      const theme =
-        savedTheme ||
-        (prefersDark ? "dark" : "light");
-
-      document.documentElement
-        .setAttribute(
-          "data-theme",
-          theme
-        );
-
-    })();
-  </script>
+  <script src="../assets/js/theme-init.js"></script>
 
 
   <!-- CSS -->
