@@ -1,0 +1,10 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Ferramentas temporárias de diagnóstico
+/hero-preview.html
+
+# Recursos gráficos originais da Hero
+/assets/images/hero/*.png

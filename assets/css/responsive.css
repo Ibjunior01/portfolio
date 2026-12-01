@@ -394,3 +394,16 @@
   }
 
 }
+
+/* ==================================================
+   HEADER — RESPONSIVE CONTAINER
+   ================================================== */
+
+@media (max-width: 520px) {
+  .site-header .header-inner {
+    width: min(
+      calc(100% - 2rem),
+      var(--container-wide)
+    );
+  }
+}

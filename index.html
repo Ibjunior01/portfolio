@@ -111,12 +111,34 @@
     content="Portfólio de Ibermon Junior — Desenvolvedor Full Stack, Automação, IA e Dados"
   >
 
-
-  <!-- TEMA -->
-
   <!-- TEMA -->
   <script src="assets/js/theme-init.js"></script>
 
+  <!-- Critical Typography -->
+
+  <link
+    rel="preload"
+    href="assets/fonts/instrument-serif/instrument-serif-regular.woff2"
+    as="font"
+    type="font/woff2"
+    crossorigin
+  >
+
+  <link
+    rel="preload"
+    href="assets/fonts/instrument-serif/instrument-serif-italic.woff2"
+    as="font"
+    type="font/woff2"
+    crossorigin
+  >
+
+  <link
+    rel="preload"
+    href="assets/fonts/manrope/manrope-variable.woff2"
+    as="font"
+    type="font/woff2"
+    crossorigin
+  >
 
   <!-- CSS -->
 
@@ -126,6 +148,7 @@
   <link rel="stylesheet" href="assets/css/components.css">
   <link rel="stylesheet" href="assets/css/layout.css">
   <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="stylesheet" href="assets/css/hero.css">
 
 
   <!-- DADOS ESTRUTURADOS -->
@@ -169,115 +192,281 @@
   ></header>
 
   <main id="conteudo-principal">
-    <section class="hero section">
-      <div class="container hero-grid">
-        <div class="hero-content">
-          <p class="eyebrow">
-            Desenvolvimento Full Stack • Automação • IA • Dados
-          </p>
+    <!-- ==================================================
+        HERO — THE ENGINEERING OF TIME
+        ================================================== -->
+    <section
+      class="cinematic-hero"
+      id="inicio"
+      aria-labelledby="hero-title"
+    >
 
-          <h1>
-            Software aplicado a
-            <span>problemas reais de negócio.</span>
-          </h1>
+      <div class="container cinematic-container">
 
-          <p class="hero-description">
-            Desenvolvimento de aplicações web, APIs e automações utilizando
-            software, inteligência artificial e dados para organizar processos,
-            integrar sistemas e transformar necessidades reais em soluções.
-          </p>
+        <div class="cinematic-grid">
 
-          <div class="hero-actions">
-            <a 
-              class="button button-primary" 
-              href="projetos/index.html">Ver projetos
-            </a>
+          <!-- CONTEÚDO -->
 
-            <a
-              class="button button-secondary"
-              href="solucoes/index.html"
+          <div class="cinematic-content">
+
+            <p class="eyebrow cinematic-eyebrow">
+              The Art of Engineering
+            </p>
+
+            <h1
+              class="cinematic-title"
+              id="hero-title"
             >
-              Soluções para empresas
-            </a>
-          </div>
+              <span>Projetar.</span>
+              <span>Construir.</span>
 
-          <div class="hero-links" aria-label="Links profissionais">
+              <span class="cinematic-accent">
+                Transformar.
+              </span>
+            </h1>
 
-            <a
-              href="https://github.com/Ibjunior01"
-              target="_blank"
-              rel="noopener noreferrer"
+            <p class="cinematic-description">
+              Engenharia de software, automação e
+              inteligência aplicada a problemas reais
+              de negócio.
+            </p>
+
+            <div class="cinematic-actions">
+
+              <a
+                class="button button-primary"
+                href="projetos/index.html"
+              >
+                Explorar projetos
+                <span aria-hidden="true">↗</span>
+              </a>
+
+              <a
+                class="button button-secondary"
+                href="solucoes/index.html"
+              >
+                Conhecer soluções
+              </a>
+
+            </div>
+
+            <div
+              class="cinematic-social"
+              aria-label="Links profissionais"
             >
-              GitHub
-            </a>
 
-            <a
-              href="https://linkedin.com/in/ibermonjunior"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              LinkedIn
-            </a>
+              <a
+                href="https://github.com/Ibjunior01"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub
+                <span aria-hidden="true">↗</span>
+              </a>
 
-            <a href="#contato">
-              Contato
-            </a>
+              <a
+                href="https://linkedin.com/in/ibermonjunior"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                LinkedIn
+                <span aria-hidden="true">↗</span>
+              </a>
+
+              <a href="#contato">
+                Contato
+                <span aria-hidden="true">↗</span>
+              </a>
+
+            </div>
 
           </div>
+          <!-- COMPOSIÇÃO VISUAL -->
+          <figure class="cinematic-visual">
 
-        <aside class="hero-panel" aria-label="Resumo de atuação">
-          <div class="hero-panel-header">
-            <span class="status-dot" aria-hidden="true"></span>
-            <span>Foco profissional</span>
-          </div>
+            <div class="cinematic-stage">
 
-          <div class="focus-list">
-            <article class="focus-item">
-
-              <span class="focus-number">01</span>
-
-              <div>
-                <h2>Full Stack</h2>
-                <p>
-                  Aplicações web, APIs, regras de negócio
-                  e integração entre frontend e backend.
-                </p>
+              <div
+                class="cinematic-stage-label"
+                aria-hidden="true"
+              >
+                <span>IBERMON / STUDY 001</span>
+                <span>MECHANICAL ENGINEERING</span>
               </div>
 
-            </article>
+              <!-- Área reservada ao mecanismo -->
+              <div
+                class="watch-assembly"
+                id="watch-assembly"
+                aria-hidden="true"
+              >
+
+                <!-- Recursos exclusivos da animação -->
+
+                <template id="watch-animation-assets">
+
+                  <img
+                    class="watch-layer watch-base"
+                    src="assets/images/hero/watch-base.webp"
+                    alt=""
+                  >
+
+                  <img
+                    class="watch-layer watch-component watch-gear-01"
+                    src="assets/images/hero/watch-gear-01.webp"
+                    alt=""
+                    draggable="false"
+                  >
+
+                  <img
+                    class="watch-layer watch-component watch-gear-02"
+                    src="assets/images/hero/watch-gear-02.webp"
+                    alt=""
+                    draggable="false"
+                  >
+
+                  <img
+                    class="watch-layer watch-component watch-gear-03"
+                    src="assets/images/hero/watch-gear-03.webp"
+                    alt=""
+                    draggable="false"
+                  >
+
+                  <img
+                    class="watch-layer watch-component watch-gear-04"
+                    src="assets/images/hero/watch-gear-04.webp"
+                    alt=""
+                    draggable="false"
+                  >
+
+                  <img
+                    class="watch-layer watch-component watch-balance"
+                    src="assets/images/hero/watch-balance.webp"
+                    alt=""
+                    draggable="false"
+                  >
+
+                </template>
+
+                <!-- Imagem principal e fallback estático -->
+                <img
+                  class="watch-layer watch-master"
+
+                  src="assets/images/hero/watch-assembled.webp"
+
+                  srcset="
+                    assets/images/hero/watch-assembled-480.webp 480w,
+                    assets/images/hero/watch-assembled-800.webp 800w,
+                    assets/images/hero/watch-assembled.webp 1254w
+                  "
+
+                  sizes="
+                    (max-width: 520px) min(calc(84vw - 27px), 360px),
+                    (max-width: 980px) min(calc(68vw - 44px), 435px),
+                    (max-height: 699px) 440px,
+                    520px
+                  "
+
+                  width="1254"
+                  height="1254"
+
+                  alt=""
+
+                  loading="eager"
+                  fetchpriority="high"
+                  decoding="async"
+                >
 
 
-            <article class="focus-item">
-
-              <span class="focus-number">02</span>
-
-              <div>
-                <h2>Automação e IA</h2>
-                <p>
-                  Integrações, agentes inteligentes
-                  e redução de tarefas repetitivas.
-                </p>
               </div>
 
-            </article>
 
-
-            <article class="focus-item">
-
-              <span class="focus-number">03</span>
-
-              <div>
-                <h2>Dados e BI</h2>
-                <p>
-                  Indicadores, dashboards e análise
-                  de dados para apoiar decisões.
-                </p>
+              <div
+                class="cinematic-stage-footer"
+                aria-hidden="true"
+              >
+                <span>DESIGN / BUILD / TRANSFORM</span>
+                <span>FIG. 01</span>
               </div>
 
-            </article>
-          </div>
-        </aside>
+            </div>
+
+            <!-- Indicador narrativo da montagem -->
+            <div
+              class="assembly-progress"
+              id="assembly-progress"
+              aria-hidden="true"
+            >
+
+              <div class="assembly-progress-header">
+
+                <span
+                  class="assembly-phase"
+                  id="assembly-phase"
+                >
+                  01 / 04 — PROJETAR
+                </span>
+
+                <span
+                  class="assembly-percentage"
+                  id="assembly-percentage"
+                >
+                  00%
+                </span>
+
+              </div>
+
+              <div class="assembly-progress-track">
+
+                <span
+                  class="assembly-progress-fill"
+                  id="assembly-progress-fill"
+                ></span>
+
+              </div>
+
+              <p
+                class="assembly-narrative"
+                id="assembly-narrative"
+              >
+                Compreender o problema antes de construir.
+              </p>
+
+            </div>
+
+            <figcaption class="cinematic-caption">
+              <span>
+                Estudo 001 — A engenharia do tempo
+              </span>
+
+              <span>IBERMON LAB</span>
+            </figcaption>
+
+          </figure>
+
+        </div>
+
+
+        <!-- TRANSIÇÃO -->
+
+        <div class="cinematic-footer">
+
+          <span class="cinematic-footer-index">
+            01 / THE ENGINEERING OF TIME
+          </span>
+
+          <a
+            class="cinematic-scroll"
+            href="#projetos"
+          >
+            Explorar portfólio
+            <span aria-hidden="true">↓</span>
+          </a>
+
+        </div>
+
       </div>
+
     </section>
 
     <section class="section section-muted" id="projetos">
@@ -659,6 +848,7 @@
   <script src="assets/js/projects.js"></script>
   <script src="assets/js/navigation.js"></script>
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/hero-loader.js" defer></script>
 </body>
 </html>
 
