@@ -30,10 +30,55 @@ const portfolioProjects = [
 
   slug: "serviceflow.html",
 
-  featured: true
-},
+  image: "assets/images/projects/serviceflow/dashboard.png",
 
- // 02 — IA E AUTOMAÇÃO
+  imageAlt: "Dashboard operacional e financeiro do ServiceFlow",
+
+  liveUrl: "https://serviceflow-liard.vercel.app/",
+
+  featured: true
+  },
+
+ // 02 — WEBSITE INSTITUCIONAL — INSTITUTO PILATES
+  {
+    id: "instituto-pilates",
+
+    name: "Instituto Pilates por Lívia Lavor",
+
+    category: "Desenvolvimento",
+
+    type: "Website Institucional • Frontend",
+
+    status: "PUBLICADO",
+
+    statusKey: "concluido",
+
+    statusClass: "status-concluido",
+
+    problem:
+      "Organizar a presença digital de duas unidades de Pilates, apresentando serviços, profissionais e treinamentos em um website responsivo, com SEO local e canais de agendamento.",
+
+    stack: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Motion",
+      "Cloudflare"
+    ],
+
+    slug: "instituto-pilates.html",
+
+    image: "assets/images/projects/instituto-pilates/home-desktop.webp",
+
+    imageAlt: "Página inicial do website Instituto Pilates por Lívia Lavor",
+
+    liveUrl: "https://www.institutopilateslivia.com.br/",
+
+    featured: true
+  },
+
+ // 03— IA E AUTOMAÇÃO
   {
   id: "agente-ia-instagram",
 
@@ -61,12 +106,18 @@ const portfolioProjects = [
     "Pytest"
   ],
 
-  slug: "agente-ia-instagram.html",
+  slug: "monitor-milhas.html",
+
+  image: "assets/images/projects/monitor-milhas/cover.webp",
+
+  imageAlt: "Dashboard e simulador comparativo do Monitor de Milhas",
+
+  liveUrl: "https://monitormilhas.streamlit.app/",
 
   featured: true
   },
 
-// 03 — DataBoard → Dados + Flask + Engenharia de Software
+// 04 — DataBoard → Dados + Flask + Engenharia de Software
 {
   id: "databoard-reports",
 
@@ -96,10 +147,14 @@ const portfolioProjects = [
 
   slug: "databoard-reports.html",
 
+  image: "assets/images/projects/databoard-reports/cover.webp",
+
+  imageAlt: "Arquitetura técnica do DataBoard Reports",
+
   featured: true
 },
 
-// 04 — Monitor milhas
+// 05 — Monitor milhas
 {
   id: "monitor-milhas",
 
@@ -129,10 +184,16 @@ const portfolioProjects = [
 
   slug: "monitor-milhas.html",
 
+  image: "assets/images/projects/monitor-milhas/cover.webp",
+
+  imageAlt: "Dashboard e simulador comparativo do Monitor de Milhas",
+
+  liveUrl: "https://monitormilhas.streamlit.app/",
+
   featured: false
 },
 
-// 05 — SISTEMA OPERACIONAL / FINANCEIRO
+// 06 — SISTEMA OPERACIONAL / FINANCEIRO
   {
     id: "pilates",
     name: "Gestão para Estúdio de Pilates",
@@ -157,7 +218,7 @@ const portfolioProjects = [
     featured: false
   },
 
-// 06 — AUTOMAÇÃO GOOGLE WORKSPACE
+// 07 — AUTOMAÇÃO GOOGLE WORKSPACE
   {
     id: "gestao-estudos",
     name: "Sistema de Gestão de Estudos",
@@ -183,7 +244,7 @@ const portfolioProjects = [
   },
 
 
-// 07 — EM DESENVOLVIMENTO
+// 08 — EM DESENVOLVIMENTO
   {
     id: "whatsapp-scheduler",
     name: "WhatsApp Scheduler Pro",
@@ -209,7 +270,7 @@ const portfolioProjects = [
     featured: false
   },
 
-// 08 Manutenção
+// 09 Manutenção
 
   {
     id: "manutencao",
